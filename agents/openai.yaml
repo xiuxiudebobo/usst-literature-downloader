@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "USST 文献下载"
+  short_description: "通过上海理工大学图书馆、VPN 和已登录浏览器合法获取并整理文献全文。"
+  default_prompt: "Use $usst-literature-downloader 通过我已登录的上海理工大学图书馆/VPN 浏览器会话下载并整理这些文献。"
+
+policy:
+  allow_implicit_invocation: true

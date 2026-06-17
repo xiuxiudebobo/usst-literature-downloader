@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+literature_runs/
+downloaded_fulltexts/
+已下载全文/
+下载报告.pdf
+下载报告.html
+*.pdf
+*.docx
+*.xlsx
+*.zip
